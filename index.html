@@ -3,30 +3,47 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f4efff" />
-  <title>Svaksha Mitra</title>
+  <meta name="theme-color" content="#b8dcff" />
+  <title>Svaksha Mitra — Talk, Learn, Explore</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main class="app">
-    <header class="topbar">
-      <div class="brand-mark" aria-hidden="true">✦</div>
-      <div><h1>Svaksha Mitra</h1><p>Your friendly Telugu & English chat buddy</p></div>
-      <label class="language">Language
-        <select id="language"><option value="en">English</option><option value="te">తెలుగు</option></select>
-      </label>
-    </header>
-    <section class="chat-card" aria-label="Chat with Svaksha Mitra">
-      <div class="welcome"><div class="bot" aria-hidden="true">🤖</div><h2>Hi! I'm Svaksha Mitra</h2><p>What would you like to talk about today?</p></div>
-      <div id="messages" class="messages" aria-live="polite"></div>
-      <form id="chat-form" class="composer">
-        <input id="message-input" type="text" placeholder="Type your message…" autocomplete="off" aria-label="Your message" />
-        <button type="button" id="mic-button" aria-label="Start voice input">🎙️</button>
-        <button type="submit" id="send-button">Send</button>
-      </form>
-      <p class="note">A friendly demo is being set up. AI replies and voice features will be connected next.</p>
+  <div class="scenery" aria-hidden="true"><span class="cloud cloud-one"></span><span class="cloud cloud-two"></span><span class="castle">🏰</span><span class="hill"></span></div>
+  <main class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Svaksha Mitra home"><span class="brand-bots">🤖</span><span class="brand-name">Svaksha <b>Mitra</b></span><span class="tagline">♡ Talk · Learn · Explore 💗</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="chat">💬 <span>Chat</span></button>
+        <button class="nav-item" data-page="learn">🎓 <span>Learn</span></button>
+        <button class="nav-item" data-page="stories">📖 <span>Stories</span></button>
+        <button class="nav-item" data-page="games">🎮 <span>Games</span></button>
+        <button class="nav-item" data-page="settings">⚙️ <span>Settings</span></button>
+      </nav>
+      <div class="cheer"><span>⭐</span><strong>You’re amazing!</strong><small>Keep being curious ✨</small></div>
+      <div class="sidebar-foot">Made with care for Svaksha 💖</div>
+    </aside>
+    <section class="workspace">
+      <header class="toolbar">
+        <div class="mobile-brand">🤖 <strong>Svaksha Mitra</strong></div>
+        <label class="language-picker" aria-label="Choose language">🌐 <select id="language"><option value="en">English</option><option value="te">తెలుగు</option></select></label>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme">☀️ <span>☾</span></button>
+      </header>
+      <div class="greeting"><div class="greeting-bot">🤖</div><div><h1>Hi! నమస్కారం! <span>👋</span></h1><p>What would you like to learn today?</p></div></div>
+      <section class="chat-panel" aria-label="Chat with Svaksha Mitra">
+        <div id="messages" class="messages" aria-live="polite">
+          <div class="message-row bot-row"><div class="avatar">🤖</div><div class="bubble bot-bubble"><p>Hello! 👋</p><p>I’m <strong>Svaksha Mitra!</strong></p><p>I’m here to help you learn, solve doubts, and have fun! 💗</p></div></div>
+          <div class="suggestions" aria-label="Try asking"><button class="suggestion">Tell me about the solar system 🌞</button><button class="suggestion">ఒక చిన్న కథ చెప్పు 📚</button><button class="suggestion">Teach me something fun ✨</button></div>
+        </div>
+        <form id="chat-form" class="composer">
+          <button type="button" id="keyboard-button" class="tool-button" aria-label="Focus message box">▦</button>
+          <input id="message-input" type="text" placeholder="Type your message..." autocomplete="off" aria-label="Your message" />
+          <button type="submit" id="send-button" class="send-button" aria-label="Send message">➤</button>
+          <button type="button" id="mic-button" class="speak-button"><span>🎙️</span><b>Speak</b></button>
+          <button type="button" id="stop-button" class="stop-button"><span>■</span><b>Stop</b></button>
+        </form>
+        <p class="note" id="status" role="status">Your friendly learning companion · English & Telugu</p>
+      </section>
     </section>
-    <footer>Made with care for Svaksha ✨</footer>
   </main>
   <script src="app.js"></script>
 </body>
