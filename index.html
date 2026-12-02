@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f4efff" />
+  <title>Svaksha Mitra</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">✦</div>
+      <div><h1>Svaksha Mitra</h1><p>Your friendly Telugu & English chat buddy</p></div>
+      <label class="language">Language
+        <select id="language"><option value="en">English</option><option value="te">తెలుగు</option></select>
+      </label>
+    </header>
+    <section class="chat-card" aria-label="Chat with Svaksha Mitra">
+      <div class="welcome"><div class="bot" aria-hidden="true">🤖</div><h2>Hi! I'm Svaksha Mitra</h2><p>What would you like to talk about today?</p></div>
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <form id="chat-form" class="composer">
+        <input id="message-input" type="text" placeholder="Type your message…" autocomplete="off" aria-label="Your message" />
+        <button type="button" id="mic-button" aria-label="Start voice input">🎙️</button>
+        <button type="submit" id="send-button">Send</button>
+      </form>
+      <p class="note">A friendly demo is being set up. AI replies and voice features will be connected next.</p>
+    </section>
+    <footer>Made with care for Svaksha ✨</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
